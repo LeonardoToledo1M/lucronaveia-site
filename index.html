@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Lucro Na Veia</title>
+  <title>Lucro NaVeia</title>
 
   <script>
   history.scrollRestoration = "manual";
@@ -83,12 +83,13 @@ body {
     .main-nav {
       display: flex;
       align-items: center;
-      gap: 54px;
+      gap: 20px;
       margin-left: auto;
-      margin-right: 28px;
+      margin-right: 0;
     }
 
     .main-nav a {
+      white-space: nowrap;
       color: #ffffff;
       text-decoration: none;
       font-size: 18px;
@@ -306,7 +307,12 @@ body {
       font-size: 18px;
     }
 
-    @media (max-width: 1180px) {
+    @media (min-width: 1231px) and (max-width: 1359px) {
+      .header-inner {padding-inline: 16px; gap: 12px;}
+      .main-nav {gap: 12px; margin-left: 60px; margin-right: auto;}
+      .main-nav a {font-size: 16px;}
+    }
+    @media (max-width: 1230px) {
       .header-inner {
         flex-wrap: wrap;
         min-height: auto;
@@ -319,6 +325,8 @@ body {
         justify-content: center;
       }
 
+    }
+    @media (max-width: 1180px) {
       .hero-inner {
         grid-template-columns: 1fr;
         gap: 36px;
@@ -435,9 +443,109 @@ body {
       }
     }
   </style>
-</head>
+<style>
+em,.copy b,.chat small{color:#4ade80;font-style:normal}
+.copy{padding:clamp(44px,6vw,94px) 6%;border-top:1px solid #ffffff15}
+.copy:nth-of-type(even){background:#02081755}
+.wrap{max-width:1380px;margin:auto}
+.copy h2,#preco h2{font-size:clamp(29px,3.3vw,46px)!important;line-height:1.12;text-wrap:balance;letter-spacing:-.03em}
+.copy p{font-size:clamp(17px,1.42vw,21px);color:#d7dfef;line-height:1.52;margin-top:12px;max-width:990px}
+.split{display:grid;grid-template-columns: .86fr 1.14fr;align-items:center;gap:5%;margin-top:36px}
+.copy h3{font-size:clamp(19px,1.6vw,24px);line-height:1.23}
+.copy article+article{margin-top:23px}
+.copy article p{font-size:clamp(16px,1.23vw,19px);margin-top:5px}
+.copy img,.chat{width:100%;border-radius:20px;border:1px solid #ffffff25;box-shadow:0 20px 54px #0005}
+.copy .end{margin-top:30px;font-weight:bold;color:#4ade80}
+.chat{background:#0b191f;overflow:hidden;max-width:520px;margin:auto}
+.chat header{background:#1c3038;padding:18px 24px;display:flex;align-items:center;gap:14px}
+.chat i{background:#22c55e;color:#021728;border-radius:50%;padding:11px;font-style:normal;font-weight:bold}
+.chat div{margin:24px 6%;background:#223640;padding:14px 18px;width:75%;border-radius:2px 15px 15px;font-size:17px}
+.chat div:nth-child(even){margin-left:auto;background:#075849;border-radius:15px 2px 15px 15px}
+.chat footer{text-align:center;padding:0 0 18px;color:#a5baca;font-size:14px}
+dialog{margin:auto;background:#0b192e;color:white;border:1px solid #ffffff30;border-radius:20px;padding:30px;width:min(400px,90%)}
+dialog::backdrop{background:#010715cc}dialog button{margin-top:18px}
+@media(max-width:1000px){.split{grid-template-columns:100%;gap:30px}.hero-inner{grid-template-columns:100%}.copy{padding-inline:5%}#preco{padding:48px 4%!important}#preco>div>div{padding:26px 18px!important}.hero-left,.price-card{min-width:0}.header-inner{flex-wrap:wrap}.hero-buttons{flex-wrap:wrap}}
+@media(min-width:1001px){
+ body{--body:clamp(15px,min(1.25vw,2.2vh),19px);--space:clamp(8px,1.4vh,16px)}
+ .opening{display:grid;grid-template-rows:auto 1fr;min-height:100svh}
+ .hero{min-height:0;display:grid;align-items:center;padding:2vh 5%}
+ .hero-inner{grid-template-columns:1fr min(34vw,430px);gap:4vw}
+ .hero-left,.hero-left p{max-width:none}
+ .hero-left h1{font-size:clamp(32px,min(3.55vw,6.2vh),60px);line-height:1.04;letter-spacing:-.035em;margin-bottom:var(--space)}
+ .hero-left p,.hero-highlight,.eyebrow{font-size:var(--body);line-height:1.34;margin:0 0 var(--space)}
+ .hero-buttons{margin:0 0 10px;gap:14px}.hero-buttons a.btn-primary,.hero-buttons a.btn-secondary,.price-card .btn-primary,#preco a{min-width:0;padding:10px 21px!important;font-size:var(--body)!important}
+ .btn-primary .arrow{font-size:22px}.hero-note{font-size:14px}
+ .price-card{padding:clamp(18px,3vh,30px) 1.8vw}
+ .price-card h3,.price-sub{font-size:var(--body);margin-bottom:var(--space)}
+ .price-big{font-size:clamp(46px,7.3vh,68px);margin-bottom:8px}
+ .price-list{margin-bottom:2vh}.price-list li{font-size:clamp(14px,min(1.14vw,2vh),17px);margin-bottom:1.2vh;gap:6px}
+ section[id]{min-height:100svh;display:grid;align-items:center;padding:3vh 5%!important;scroll-margin-top:0}
+ .wrap{width:100%}
+ .copy h2,#preco h2{font-size:clamp(28px,min(3vw,4.7vh),43px)!important}
+ .copy p,.copy article p,#preco p{font-size:var(--body)!important;line-height:1.34;max-width:1100px;margin-top:1vh}
+ .copy h3{font-size:clamp(17px,2.6vh,23px)}.copy article p{margin-top:4px}
+ .split{grid-template-columns:1fr 1fr;gap:4%;margin-top:3vh}
+ .copy article+article{margin-top:2vh}.copy .end{margin-top:2.5vh}
+ .copy img{max-height:54vh;object-fit:contain}
+ .chat header{padding:1.2vh 20px}.chat div{font-size:var(--body);margin-block:1.6vh;padding:1.1vh 16px;width:81%}
+ #preco>div{justify-content:center!important}#preco>div>div{padding:3.5vh 3vw!important;max-width:1050px!important}
+ #preco .price-list{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+ #preco p{margin-block:1.6vh!important}
+}
+@media(min-width:1001px) and (max-height:720px){
+ .hero-left h1{font-size:min(3.1vw,5.6vh)}.hero-left p,.hero-highlight,.eyebrow{margin-bottom:8px}
+ .copy article+article{margin-top:10px}.split{margin-top:14px}.copy .end{margin-top:12px}
+ #preco>div>div{padding-block:16px!important}
+}
+:root{--dock:76px}
+.site-header{position:fixed;top:0;left:0;z-index:20;background:#030a18f7}
+.opening{padding-top:var(--initial,111px)}
+.site-header.compact{padding-top:0;box-shadow:0 5px 20px #0003}
+.compact .header-inner{height:calc(var(--dock) - 1px);min-height:0;padding-block:0}
+.compact .logo-wrap{height:100%}
+.compact .logo-wrap img{height:116px}
+.main-nav a[aria-current]{color:#4ade80}
+section[id]{scroll-margin-top:var(--dock)}
+@media(min-width:1001px){
+ .opening{grid-template-rows:1fr}
+ section[id]{min-height:calc(100svh - var(--dock));padding-block:1.5vh!important}
+ .split{margin-top:1.8vh}
+ .copy .end{margin-top:1.6vh}
+ .copy article+article{margin-top:1.5vh}
+ .chat div{margin-block:1.3vh;padding-block:.9vh}
+ #preco>div>div{padding-block:2vh!important}
+ #preco p{margin-block:1vh!important}
+}
+@media(min-width:1001px) and (max-width:1230px){
+ .header-inner{gap:14px;justify-content:space-between}
+ .compact .header-inner{flex-wrap:nowrap;padding-inline:14px;gap:10px}
+ .compact .main-nav{order:0;width:auto;gap:12px;margin-left:42px}
+ .compact .main-nav a{font-size:14px}
+ .compact .header-actions{gap:10px}
+ .compact .header-actions a{min-width:0;padding:11px 15px;font-size:15px}
+}
+@media(max-width:1000px){
+ :root{--dock:100px}
+ .header-inner,.compact .header-inner{padding:0 12px;gap:0;justify-content:space-between;min-height:0}
+ .logo-wrap,.compact .logo-wrap{height:59px}
+ .logo-wrap img,.compact .logo-wrap img{height:min(24vw,100px);transform:scale(1.14)}
+ .header-actions{width:auto;gap:8px}
+ .header-actions a{min-width:0;padding:9px 11px;font-size:14px}
+ .main-nav{gap:0;justify-content:space-between;height:40px}
+ .main-nav a{font-size:clamp(11px,2.85vw,16px)}
+}
+@media(max-width:560px){
+ :root{--dock:123px}
+ .main-nav{height:63px;justify-content:center;column-gap:16px}
+ .main-nav a{font-size:14px;padding:4px 0}
+ .header-actions a{font-size:clamp(11px,3vw,14px);padding:8px 6px}
+ .logo-wrap img,.compact .logo-wrap img{height:21vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body>
 
+  <div class="opening">
   <header class="site-header">
     <div class="header-inner">
       <a class="logo-wrap" href="#">
@@ -445,6 +553,7 @@ body {
       </a>
 
       <nav class="main-nav">
+  <a href="#configuracao">Como funciona</a>
   <a href="#dashboards">Dashboards</a>
   <a href="#produtos">Controles</a>
   <a href="#multiloja">Multi-lojas</a>
@@ -463,24 +572,14 @@ body {
       <div class="hero-left">
         <div class="eyebrow">Gestão descomplicada para pequenos negócios</div>
 
-        <h1>Você não precisa ser especialista em gestão para administrar bem seu negócio.</h1>
-
-        <p>
-          Se você tem um restaurante, bar, pizzaria ou outro pequeno negócio de alimentação, sabe como é difícil conciliar a rotina da operação com a administração da empresa.
-
-</p>
-        <p>
-          O Lucro NaVeia ajuda você a organizar suas compras, vendas, despesas, estoques, custos e margens, transformando essas informações em decisões mais inteligentes para o seu negócio.
-
-        </p>
-
-        <div class="hero-highlight">
-          Menos burocracia. Mais informação. Mais controle sobre seu lucro.
-        </div>
-
-        <div class="hero-buttons">
+        <h1>Um sistema de gestão que já vem com seu próprio <em>analista de inteligência artificial.</em></h1>
+<p>Você cuida da operação. O Lucro NaVeia ajuda você a cuidar da administração.</p>
+<p><strong>Comece em poucas horas, mesmo sem experiência em gestão.</strong></p>
+<p>Envie fotos de notas de compra, relatórios de vendas, planilhas e outras informações pelo WhatsApp. Seu analista de IA ajuda a configurar o sistema, organizar seus dados e manter suas informações atualizadas.</p>
+<p>Saiba quanto realmente ganha, quanto custa cada produto, onde está perdendo dinheiro e como melhorar seus resultados.</p>
+<div class="hero-highlight">Menos trabalho administrativo. Mais controle sobre seu lucro.</div><div class="hero-buttons">
           <a class="btn-primary" href="https://app.lucronaveia.com/assinatura">
-            Comece agora <span class="arrow">→</span>
+            Quero começar agora <span class="arrow">→</span>
           </a>
 
           <a class="btn-secondary" href="https://app.lucronaveia.com/login">
@@ -489,7 +588,7 @@ body {
         </div>
 
         <div class="hero-note">
-          Sem sistemas complicados, sem integrações obrigatórias e sem fidelidade.
+          Sem integrações obrigatórias, sem taxa de adesão e sem fidelidade.
         </div>
       </div>
 
@@ -499,7 +598,7 @@ body {
         <div class="price-sub">por loja</div>
 
         <ul class="price-list">
-          <li>Gestão de compras, vendas e despesas</li>
+          <li>Analista de inteligência artificial incluído</li><li>Configuração assistida pelo WhatsApp</li><li>Gestão de compras, vendas e despesas</li>
           <li>Controle de estoques e desperdícios</li>
           <li>Custos, fichas técnicas e precificação</li>
           <li>CMV e margens por produto</li>
@@ -513,165 +612,17 @@ body {
       </div>
     </div>
   </section>
-  <section id="dashboards" style="padding: 36px 80px 110px; border-top: 1px solid rgba(255,255,255,0.06);">
-    <div style="max-width: 1380px; margin: 0 auto;">
-      <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 18px;">Todas as informações que você precisa para administrar melhor seu negócio.</h2>
-      <p style="font-size: 20px; color: #d7dfef; max-width: 900px; margin-bottom: 28px;">
-        Utilize os relatórios de vendas que você já possui, registre suas compras e despesas e acompanhe seus resultados de forma simples e organizada.
-      </p>
-      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; align-items: stretch;">
-      <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 290px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-  <div style="font-size: 34px; font-weight: 800; color: #22c55e; line-height: 1; margin-bottom: 18px;">Conheça seu resultado financeiro</div>
-  <div style="font-size: 30px; line-height: 1.15; font-weight: 800; color: #ffffff; margin-bottom: 18px;"></div>
-  <p style="font-size: 24px; line-height: 1.35; color: #d7dfef;">
-    Saiba quanto você faturou, quanto gastou e quanto efetivamente lucrou.
-  </p>
-</div>
-        <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 290px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-  <div style="font-size: 34px; font-weight: 800; color: #22c55e; line-height: 1; margin-bottom: 18px;">Entenda a evolução do seu negócio</div>
-  <div style="font-size: 30px; line-height: 1.15; font-weight: 800; color: #ffffff; margin-bottom: 18px;"></div>
-  <p style="font-size: 24px; line-height: 1.35; color: #d7dfef;">
-    Compare faturamento, custos, despesas e margens ao longo dos meses.
-  </p>
-</div>
-        <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34,197,94,0.45); border-radius: 26px; padding: 40px 34px; min-height: 290px; box-shadow: 0 18px 40px rgba(0,0,0,0.28), 0 0 40px rgba(34,197,94,0.08);">
-  <div style="font-size: 34px; font-weight: 800; color: #22c55e; line-height: 1; margin-bottom: 18px;">Identifique oportunidades de melhoria</div>
-  <div style="font-size: 30px; line-height: 1.15; font-weight: 800; color: #ffffff; margin-bottom: 18px;"></div>
-  <p style="font-size: 24px; line-height: 1.35; color: #d7dfef;">
-    Descubra quais custos e despesas mais impactam seus resultados e onde você pode melhorar.
-  </p>
-</div>
-      </div>
-    </div>
-    <div style="margin-top: 42px; background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 22px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-  
-  <div style="font-size: 28px; font-weight: 800; color: #ffffff; margin-bottom: 10px;">
-    Tome decisões com segurança
   </div>
-
-  <p style="font-size: 18px; line-height: 1.5; color: #d7dfef; margin-bottom: 22px; max-width: 920px;">
-    Tenha seus principais indicadores gerenciais organizados automaticamente, sem precisar construir planilhas ou dominar conceitos avançados de administração.
-  </p>
-
-  <div style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03);">
-    <div style="max-height: 520px; overflow: hidden;">
-  <img 
-    src="dashboard-hero.png" 
-    alt="Dashboard do sistema Lucro Na Veia"
-    style="display: block; width: 100%; height: auto;"
-  />
-</div>
-  </div>
-
-</div>  </section>
-  
-<section id="produtos" style="padding: 36px 80px 110px; border-top: 1px solid rgba(255,255,255,0.06);">
-  <div style="max-width: 1380px; margin: 0 auto;">
-    <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 18px;">Organize o essencial. O Lucro NaVeia faz os cálculos para você.</h2>
-    <p style="font-size: 20px; color: #d7dfef; max-width: 900px; margin-bottom: 28px;">
-      Não precisa mudar sua forma de vender nem implantar um sistema complexo. Com poucos controles, você terá informações valiosas para administrar seu negócio.
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px;">
-      
-            <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Conheça o custo e a margem de cada produto</div>
-              <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Cadastre seus produtos e fichas técnicas. Saiba quanto custa produzir, qual sua margem e se o preço de venda está adequado.
-        </p>
-      </div>
-
-      <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Mantenha seus custos sempre atualizados</div>
-        <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Registre suas compras e o sistema recalcula automaticamente os custos e as margens dos produtos afetados.
-        </p>
-      </div>
-
-      <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34,197,94,0.45); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28), 0 0 40px rgba(34,197,94,0.08);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Controle seu estoque sem complicação</div>
-        <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Faça a contagem periódica do estoque, registre suas vendas e identifique diferenças de consumo, desperdícios e perdas de mercadoria.
-        </p>
-      </div>
-    </div>
-
-    <div style="margin-top: 40px; text-align: center;">
-  <img 
-    src="produtos-lucro-perdas-dark.png" 
-    alt="Análise de produtos, lucro e perdas"
-    style="
-      width: 100%;
-      max-width: 1100px;
-      border-radius: 16px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    "
-  >
-</div>
-    </div>
-</section>
-  
-  <section id="multiloja" style="padding: 36px 80px 110px; border-top: 1px solid rgba(255,255,255,0.06); background: rgba(2, 8, 23, 0.35);">
-    <div style="max-width: 1380px; margin: 0 auto;">
-    <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 18px;">Seu negócio cresceu? Sua gestão acompanha.</h2>
-    <p style="font-size: 20px; color: #d7dfef; max-width: 980px; margin-bottom: 28px;">
-      Administre uma ou várias unidades com a mesma facilidade, sem precisar manter controles e planilhas separados.
-    </p>
-
-    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; align-items: stretch;">
-      <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Compare suas unidades</div>
-        <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Analise faturamento, custos, despesas, margens e resultados de cada loja.
-        </p>
-      </div>
-
-      <div style="background: rgba(8, 18, 37, 0.96); border: 1px solid rgba(34,197,94,0.22); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Identifique as melhores práticas</div>
-        <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Descubra quais unidades apresentam os melhores indicadores e utilize essas informações para melhorar as demais.</p>
-      </div>
-
-      <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34,197,94,0.45); border-radius: 26px; padding: 40px 34px; min-height: 260px; box-shadow: 0 18px 40px rgba(0,0,0,0.28), 0 0 40px rgba(34,197,94,0.08);">
-        <div style="font-size: 30px; font-weight: 800; color: #22c55e; margin-bottom: 18px;">Tenha uma visão consolidada</div>
-        <p style="font-size: 22px; line-height: 1.35; color: #d7dfef;">
-          Acompanhe o desempenho de toda a sua empresa em um único painel.
-        </p>
-      </div>
-    </div>
-  </div>
-    <section style="padding: 80px 20px; background: #0b1220;">
-  <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
-
-    <h2 style="font-size: 32px; color: white; margin-bottom: 10px;">
-      Todas as suas lojas. Uma única plataforma.
-    </h2>
-
-    <p style="color: #a0aec0; margin-bottom: 40px;">
-      Mais organização, autonomia e informações para crescer com segurança.
-    </p>
-
-    <div style="max-height: 520px; overflow: hidden; border-radius: 12px;">
-      <img 
-        src="multiempresa-dashboard-dark.png" 
-        alt="Dashboard multiempresa Lucro Na Veia"
-        style="width: 100%; display: block;"
-      />
-    </div>
-
-  </div>
-</section>
-
-<section id="preco" style="padding: 72px 80px 140px; border-top: 1px solid rgba(255,255,255,0.06); background: rgba(2, 8, 23, 0.6);">
+  <section class="copy" id="configuracao"><div class="wrap"><h2>Em poucas horas, sua empresa pode estar organizada.</h2><p>Esqueça as implantações demoradas, os treinamentos intermináveis e as planilhas complicadas.</p><p>Seu analista de inteligência artificial acompanha você desde a configuração inicial até a administração do dia a dia.</p><div class="split"><div><article><h3><b>01.</b> Envie as informações que você já tem.</h3><p>Fotos de notas de compra, listas de produtos, cardápios, planilhas e relatórios de vendas. Tudo pelo WhatsApp.</p></article><article><h3><b>02.</b> Seu analista ajuda a configurar o sistema.</h3><p>Ele organiza as informações, preenche os cadastros e orienta você sobre o que ainda precisa ser informado.</p></article><article><h3><b>03.</b> Comece a acompanhar seus resultados.</h3><p>Acesse seus painéis, conheça seus custos e margens e converse com seu analista sempre que precisar entender seus números.</p></article><article><h3>E depois da configuração?</h3><p>Continue enviando suas informações pelo WhatsApp. Seu analista ajuda a manter o sistema atualizado e acompanha a evolução do seu negócio.</p></article></div><aside class="chat"><header><i>IA</i><span>Lucro NaVeia<br><small>Analista de gestão</small></span></header><div>Segue a nota de hoje.<br>📎 Nota de compra.pdf</div><div>Encontrei 12 itens. O café subiu de R$ 60 para R$ 66 por quilo. Posso registrar a compra?</div><div>Pode! E como ficou a margem do espresso?</div><div>Compra registrada. Com a dose de 10 g, o custo por xícara subiu R$ 0,06. A R$ 6 por café, a margem caiu 1 ponto percentual.</div><footer>Exemplo de conversa pelo WhatsApp</footer></aside></div><p class="end">Simples de começar. Simples de manter.</p></div></section><section class="copy" id="dashboards"><div class="wrap"><h2>Entender os números do seu negócio ficou muito mais fácil.</h2><p>O Lucro NaVeia organiza suas informações em painéis simples e intuitivos. E você ainda conta com um analista de inteligência artificial para interpretar seus resultados, esclarecer dúvidas e ajudar a identificar oportunidades de melhoria.</p><div class="split"><div><article><h3>Quanto realmente sobrou no final do mês?</h3><p>Acompanhe seu faturamento, seus custos, suas despesas e o lucro efetivo do seu negócio.</p></article><article><h3>Por que vendi mais e lucrei menos?</h3><p>Compare seus resultados ao longo dos meses e identifique o que está comprometendo sua rentabilidade.</p></article><article><h3>Onde estou perdendo dinheiro?</h3><p>Identifique desperdícios, perdas de estoque, aumentos de custos, despesas excessivas e produtos com margens insuficientes.</p></article><article><h3>O que posso fazer para melhorar?</h3><p>Converse com seu analista pelo WhatsApp e receba orientações baseadas nos números reais da sua empresa.</p></article></div><img src="dashboard-hero.png" alt="Entender os números do seu negócio ficou muito mais fácil."></div><p class="end">Você não precisa ser especialista em finanças para entender o que está acontecendo com o seu dinheiro.</p></div></section><section class="copy" id="produtos"><div class="wrap"><h2>Você sabe quanto realmente ganha em cada produto que vende?</h2><p>O preço dos fornecedores muda, os custos aumentam e sua margem pode diminuir sem que você perceba. O Lucro NaVeia acompanha essas mudanças e ajuda você a proteger seu lucro.</p><div class="split"><div><article><h3>Saiba quanto custa cada produto</h3><p>Conheça o custo de aquisição ou produção de cada item, sua margem e seu markup. Descubra se está vendendo pelo preço adequado.</p></article><article><h3>Seus custos mudaram? Suas margens também.</h3><p>Envie suas notas de compra pelo WhatsApp. Seu analista registra as informações e o sistema recalcula automaticamente os custos e as margens de todos os produtos afetados.</p></article><article><h3>Saiba quando reajustar seus preços</h3><p>Visualize a rentabilidade de todos os seus produtos e simule reajustes individuais ou por categoria antes de tomar uma decisão.</p></article><article><h3>Descubra as perdas que você não consegue enxergar</h3><p>Compare o estoque esperado com o estoque real e identifique diferenças de consumo, desperdícios e possíveis desvios de mercadorias.</p></article></div><img src="produtos-lucro-perdas-dark.png" alt="Você sabe quanto realmente ganha em cada produto que vende?"></div><p class="end">Cada centavo perdido na operação é um centavo a menos no seu lucro.</p></div></section><section class="copy" id="multiloja"><div class="wrap"><h2>Uma loja ou uma rede inteira. A mesma simplicidade para administrar.</h2><p>Se você possui mais de uma unidade ou pretende expandir seu negócio, o Lucro NaVeia cresce com você.</p><div class="split"><div><article><h3>Cadastre uma vez. Utilize em todas as lojas.</h3><p>Compartilhe cadastros de produtos, insumos e fichas técnicas entre suas unidades, evitando trabalho repetitivo e mantendo a padronização do seu negócio.</p></article><article><h3>Cada loja com sua própria realidade</h3><p>Acompanhe individualmente as compras, vendas, estoques, despesas, custos e margens de cada unidade.</p></article><article><h3>Descubra por que uma loja lucra mais que a outra</h3><p>Compare os indicadores de desempenho, identifique diferenças de custos, perdas e rentabilidade e descubra oportunidades de melhoria.</p></article><article><h3>Tenha uma visão completa do seu negócio</h3><p>Acompanhe os resultados individuais e consolidados em um único painel e conte com seu analista de IA para ajudar a interpretar as diferenças entre as unidades.</p></article></div><img src="multiempresa-dashboard-dark.png" alt="Uma loja ou uma rede inteira. A mesma simplicidade para administrar."></div><p class="end">Todas as suas lojas. Uma única plataforma.<br>Mais controle para administrar. Mais segurança para crescer.</p></div></section><section id="preco" style="padding: 72px 80px 140px; border-top: 1px solid rgba(255,255,255,0.06); background: rgba(2, 8, 23, 0.6);">
   <div style="max-width: 1380px; width: 100%; margin: 0 auto; display: flex; justify-content: flex-start;">
     <div style="background: rgba(8, 18, 37, 0.92); border: 2px solid rgba(34, 197, 94, 0.92); border-radius: 26px; padding: 36px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.38); max-width: 900px; width: 100%;">
-      <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 12px;">Uma gestão profissional por um preço que cabe no seu negócio.</h2>
-      <p style="font-size: 19px; color: #d7dfef; margin-bottom: 24px;">Você não precisa de sistemas caros ou de uma grande estrutura administrativa para tomar boas decisões.</p>
+      <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 12px;">Quanto custaria ter um sistema de gestão e um analista trabalhando para o seu negócio?</h2>
+      <p style="font-size: 19px; color: #d7dfef; margin-bottom: 24px;">Provavelmente muito mais do que você imagina. Com o Lucro NaVeia, você tem os dois por menos de R$ 7 por dia.<br><br>Organize sua empresa, acompanhe seus resultados e conte com seu próprio analista de inteligência artificial para ajudar nas decisões do dia a dia.</p>
       <div class="price-big">R$ 199<span class="offer-period">/mês</span></div>
       <div class="price-sub">por loja</div>
 
       <ul class="price-list">
-        <li>Acesso a todas as funcionalidades</li>
+        <li>Sistema de gestão completo</li><li>Analista de inteligência artificial incluído</li><li>Configuração assistida pelo WhatsApp</li><li>Acesso a todas as funcionalidades</li>
         <li>Sem taxa de adesão</li>
         <li>Sem fidelidade</li>
         <li>Cancele quando quiser</li>
@@ -683,13 +634,35 @@ body {
         href="https://app.lucronaveia.com/assinatura"
         style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; border-radius: 14px; transition: 0.2s ease; cursor: pointer; background: #22c55e; color: #000000; border: none; padding: 18px 28px; font-size: 18px;"
       >
-        Quero organizar meu negócio
+        Quero começar agora
       </a>
-      <p class="hero-highlight" style="margin-top: 24px;">Lucro NaVeia. Gestão inteligente. Simples de usar. Fácil de pagar.</p>
+      <p class="hero-highlight" style="margin-top: 24px;">Seu negócio pode ser pequeno. Sua gestão pode ser profissional.</p>
     </div>
   </div>
 </section>
   
+<script>
+const bar=document.querySelector('.site-header');
+const links=[...bar.querySelectorAll('nav a')];
+const sections=links.map(link=>document.getElementById(link.hash.slice(1)));
+function updateNav(){
+ bar.classList.toggle('compact',scrollY>16);
+ const line=bar.offsetHeight+(innerHeight-bar.offsetHeight)*.35;
+ const active=sections.findLastIndex(section=>section.getBoundingClientRect().top<=line);
+ links.forEach((link,i)=>{
+  if(i===active)link.setAttribute('aria-current','location');
+  else link.removeAttribute('aria-current');
+ });
+}
+function measureHeader(){
+ bar.classList.remove('compact');
+ document.documentElement.style.setProperty('--initial',bar.offsetHeight+'px');
+ updateNav();
+}
+measureHeader();
+addEventListener('resize',measureHeader);
+addEventListener('load',measureHeader);
+addEventListener('scroll',updateNav,{passive:true});
+</script>
 </body>
 </html>
-
